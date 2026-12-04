@@ -12,7 +12,9 @@ _class: lead invert gaia
 -->
 # <!--fit-->Minicurso: Introdução ao desenvolvimento de Jogos.
 ###### Clique nos titulos para abrir as aulas.
- 
+
+# <!--fit-->[Aula 1: Introdução a programação de jogos](https://thiago-o-dev.github.io/courses/docs/lesson-devmenthors) 
+
 # <!--fit-->[Aula 1: Introdução a programação de jogos](https://thiago-o-dev.github.io/courses/docs/lesson-1) 
 - Ferramentas que serão utilizadas no curso;
 - Diferenças entre game engines;
