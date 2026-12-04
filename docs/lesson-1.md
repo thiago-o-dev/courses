@@ -43,7 +43,7 @@ class: invert
 * ## Graficos estupidos de bons.
 * ## Ótimo sistema de programação no code.
 * ## Precificação de **5%** nos **lucros** após 1 milhão
-* ## Editor pesado **pra caralho**.
+
 ###### Fortnite, Hogwarts Legacy, Final Fantasy VII Remake, Batman: Arkham Knight, PUBG, Rocket League, Black Myth: Wukong, Gears of War...
 ---
 ![width:600px brightness:0.3 bg](../img/godot_logo.png)
