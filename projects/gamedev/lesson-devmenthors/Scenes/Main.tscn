@@ -65,5 +65,8 @@ collision_mask = 4
 
 [node name="PointLight2D" type="PointLight2D" parent="Effects" unique_id=980583429]
 position = Vector2(354.00003, -5)
-scale = Vector2(6.4140615, 6.4140615)
+scale = Vector2(13.406249, 13.406249)
+shadow_enabled = true
+shadow_filter = 1
+shadow_filter_smooth = 5.0
 texture = SubResource("GradientTexture2D_v1gob")
