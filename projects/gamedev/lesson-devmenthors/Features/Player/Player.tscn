@@ -183,16 +183,15 @@ radius = 29.410883
 script = ExtResource("1_bd6kk")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1619361826]
-visible = false
 position = Vector2(0, -64)
 texture = ExtResource("1_xhfnw")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1126383739 node_paths=PackedStringArray("player_body")]
+visible = false
 position = Vector2(0, -64)
 scale = Vector2(4, 4)
 sprite_frames = SubResource("SpriteFrames_lns10")
 animation = &"idle_down"
-frame_progress = 0.38448223
 script = ExtResource("4_6ejaw")
 player_body = NodePath("..")
 
